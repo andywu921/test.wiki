@@ -1,5 +1,3 @@
-# Quick Start Guide
-
 ## Install the desktop application
 
 You need to install the desktop application first. And get your account setup and then you can use the it on your Windows.
